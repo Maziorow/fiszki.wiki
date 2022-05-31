@@ -9,4 +9,9 @@ Funkcjonalności:
 * zliczanie czasu,
 * zaimplementowana baza 100 słówek z tłumaczeniami.
 
+Autorzy:
+* https://github.com/Patryk7077
+* https://github.com/KarolinaChochrek
+* https://github.com/Maziorow
+
 
